@@ -13,9 +13,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-        repository: Scribouilli/scribouilli
-        ref: dev
         with:
+          repository: Scribouilli/scribouilli
+          ref: dev
           persist-credentials: false
 
       - name: Install
